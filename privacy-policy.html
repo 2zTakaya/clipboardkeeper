@@ -24,7 +24,7 @@
 <body>
   <main>
     <h1>Clipboard Keeper Privacy Policy</h1>
-    <p class="updated">Last updated: October 15, 2026</p>
+    <p class="updated">Last updated: December 20, 2026</p>
 
     <p>
       This Privacy Policy explains how Clipboard Keeper, provided by 2zoo App Studio,
@@ -37,7 +37,7 @@
       save action, Android's text-selection action, or Android's share menu. It can also save
       an image shared to the app or saved from the clipboard using the app's save action.
       The optional keyboard supports automatic saving. Text saving is off by default and
-      requires confirmation in keyboard settings. Image auto-saving is also off by default and
+      requires confirmation before it starts. Image auto-saving is also off by default and
       additionally requires reading its explanation and explicitly choosing to enable it.
       Previous notice-read status does not grant this permission. Going back, cancelling or
       opening settings does not enable image saving. Image saving works only while basic
@@ -61,9 +61,18 @@
     <p>
       History and image files are stored in the app's private storage on your device.
       Clipboard Keeper does not automatically upload clipboard history, images or thumbnails
-      to the developer or a cloud server. The app does not provide user accounts, advertising,
+      to the developer or a cloud server. The app does not provide user accounts, advertising or developer-operated
       analytics or crash-reporting services. User-directed sharing, pasting and backup destinations
       are described below.
+    </p>
+
+    <p>
+      Automatic saving can continue while history is locked and the keyboard is hidden.
+      In versions with privacy mode, you can pause it temporarily. Copies marked sensitive
+      are excluded by default in these versions. Unmarked secrets may still be saved.
+      Notes, tags, snippets, saved searches and organization rules are stored on your device.
+      Text recognition (OCR), QR code reading and generation, and image editing run locally
+      where available. You can save recognition results separately as text or notes.
     </p>
 
     <h2>Keyboard input</h2>
@@ -111,8 +120,15 @@
       transfer are disabled for the app. You can delete individual entries or all history in the app.
     </p>
     <p>
-      An individually deleted image may be retained briefly for the undo action. After undo and
-      other necessary processing end, the app performs cleanup of image files, thumbnails and
+      In versions with edit history, editing saved text keeps up to five previous versions and their edit times, including text you
+      removed. You can clear these versions from the entry details without deleting the current text.
+      In versions with Trash, ordinary deletion moves entries and their versions to Trash. You can restore them for up to
+      seven days or permanently delete them sooner. An earlier expiration still applies.
+      Expired entries are removed during cleanup.
+    </p>
+    <p>
+      Images in Trash remain stored. After permanent deletion, once
+      necessary processing ends, the app performs cleanup of image files, thumbnails and
       copy/share duplicates that are no longer referenced by its history. Cleanup may also run
       when the app starts again after interruption. Deleting an entry does not change the original
       file in another app, or erase copies already received by another app or service. Storage
@@ -121,8 +137,11 @@
     <p>
       If you create an encrypted backup, it is protected with the password you choose and written
       to the destination you select. Clipboard Keeper does not receive the backup or its password.
-      Saved images are currently excluded from the app's encrypted history backups and text-history
-      exports. If you select a cloud-backed document provider as a destination, that provider may
+      Encrypted backups can include images if selected. Depending on your version and options,
+      they can also include snippets, folders, rules, previous text versions and Trash.
+      Plain JSON exports are unencrypted and exclude images, previous versions and Trash.
+      In versions with locked folders and expiration dates, their protected or expiring entries
+      are excluded from plain JSON. Deleting history does not erase existing exports. If you select a cloud-backed document provider as a destination, that provider may
       store or sync the file according to its own policies.
     </p>
 
@@ -135,6 +154,10 @@
     </p>
 
     <h2>Third-party services</h2>
+    <p>
+      Versions with OCR use Google ML Kit. Images and recognized text are processed on your device. Google describes diagnostic and usage metrics for this SDK, including device and app information and processing times. Clipboard Keeper does not request direct Internet access.
+      <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>
+    </p>
     <p>
       Google Play Billing communicates with Google Play only when needed for product and purchase
       functions. Its handling of payment information is governed by Google's policies. Clipboard
@@ -156,7 +179,7 @@
     <hr class="section-divider">
 
     <h1>Clipboard Keeper プライバシーポリシー</h1>
-    <p class="updated">最終更新日: 2026年10月15日</p>
+    <p class="updated">最終更新日: 2026年12月20日</p>
 
     <p>
       本プライバシーポリシーは、2zoo App Studio が提供する Clipboard Keeper が情報をどのように取り扱うかを説明するものです。
@@ -167,7 +190,7 @@
     <p>
       Clipboard Keeper は、アプリ内の保存操作、Android のテキスト選択メニュー、共有メニューなど、対応する取り込み操作でテキストを保存します。
       アプリへ共有した画像や、クリップボードにある画像をアプリ内の保存操作で保存することもできます。
-      任意で使用するキーボードには自動保存機能があります。テキストの自動保存は初期状態でオフで、キーボード設定での確認と有効化が必要です。
+      任意で使用するキーボードには自動保存機能があります。テキストの自動保存は初期状態でオフで、開始前の確認と有効化が必要です。
       画像の自動保存も初期状態でオフで、さらに説明を読んで明確に有効化する操作が必要です。以前の案内を読んだ状態だけで画像保存を許可したことにはしません。
       戻る、キャンセル、設定画面への移動では画像の自動保存は有効になりません。画像は、基本の自動保存がオンで、このキーボードを選択中にサービスが動作している場合に保存します。
       キーボードが非表示でも対象になります。画像だけをいつでもオフにでき、テキスト保存と保存済み履歴は維持します。この画像許可は手動の保存や共有には適用しません。アクセシビリティサービスを使って履歴を収集することはありません。
@@ -181,7 +204,14 @@
     </p>
     <p>
       履歴と画像ファイルは端末上のアプリ専用領域に保存します。Clipboard Keeper が履歴の内容、画像、サムネイルを開発者やクラウドサーバーへ自動送信することはありません。
-      ユーザーアカウント、広告、解析、クラッシュレポートの機能は提供していません。ユーザー操作による共有、貼り付け、バックアップの保存先については以下に説明します。
+      ユーザーアカウント、広告、開発者独自の解析・クラッシュレポートの機能は提供していません。ユーザー操作による共有、貼り付け、バックアップの保存先については以下に説明します。
+    </p>
+
+    <p>
+      履歴のロック中やキーボードの非表示中も、自動保存が続く場合があります。プライバシーモード対応版では一時停止できます。
+      対応版では機密指定されたコピーを初期設定で除外しますが、指定のない機密情報が保存されることがあります。
+      メモ、タグ、定型文、保存した検索条件、整理ルールも端末内に保存します。
+      対応版の文字認識（OCR）、QRコードの読み取り・生成、画像編集は端末内で処理します。読み取り結果は文章やメモとして別途保存できます。
     </p>
 
     <h2>キーボード入力</h2>
@@ -214,14 +244,22 @@
       Android の自動バックアップおよび端末間移行はアプリで無効化しています。アプリ内から、個別の履歴またはすべての履歴を削除できます。
     </p>
     <p>
-      個別に削除した画像は、削除取り消しのため短い間保持される場合があります。取り消し期間や必要な処理が終わった後、履歴から参照されなくなった画像ファイル、サムネイル、
+      編集履歴に対応した版では、保存済みの文章を編集すると、変更前の本文と編集日時を直近5版まで保持します。編集で取り除いた情報も残るため、
+      必要に応じて詳細画面の「編集履歴を消去」で現在の本文を残したまま過去の版を削除できます。
+      ゴミ箱に対応した版では、通常の削除で履歴と過去の版をゴミ箱に移します。最長7日間は復元でき、期間内でも完全に削除できます。
+      それより早い有効期限がある場合は、その期限が優先されます。期限が過ぎた項目は整理処理の際に削除します。
+    </p>
+    <p>
+      ゴミ箱の画像は保持されます。完全削除に必要な処理が終わると、履歴から参照されなくなった画像ファイル、サムネイル、
       コピー・共有用の複製を削除する処理を行います。中断後の次回起動時にもクリーンアップを行う場合があります。
       履歴の削除は、他のアプリにある元ファイルを変更したり、共有先などがすでに受け取った画像を削除したりするものではありません。
       保存領域のエラーや処理の中断などで、アプリ内のファイル削除が遅れる場合があります。
     </p>
     <p>
       暗号化バックアップは、ユーザーが選んだパスワードで保護し、選んだ保存先へ書き込みます。Clipboard Keeper はバックアップやそのパスワードのコピーを受け取りません。
-      保存した画像は現在、アプリの暗号化履歴バックアップやテキスト履歴の書き出しに含まれません。クラウドと連携する文書プロバイダーを保存先に選んだ場合、その提供元の取り扱いに従って保存・同期されることがあります。
+      暗号化バックアップには「画像を含める」を選ぶと画像も保存されます。バージョンや選択内容に応じて、定型文、フォルダ、ルール、編集履歴、ゴミ箱の内容も含まれます。
+      平文JSONは暗号化されず、画像、編集履歴、ゴミ箱の内容は含みません。ロックしたフォルダ内の履歴や期限付き履歴も対象外です。
+      アプリ内で履歴を削除しても、書き出し済みのファイルは消えません。クラウドと連携する文書プロバイダーを保存先に選んだ場合、その提供元の取り扱いに従って保存・同期されることがあります。
     </p>
 
     <h2>購入</h2>
@@ -232,6 +270,10 @@
     </p>
 
     <h2>第三者サービス</h2>
+    <p>
+      文字認識に対応した版では Google ML Kit を使用し、画像と認識した文字を端末内で処理します。Google はこの SDK の診断・利用状況データとして、端末・アプリ情報や処理時間などを挙げています。Clipboard Keeper はインターネットへの直接接続権限を要求しません。
+      <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit のデータ開示情報</a>
+    </p>
     <p>
       Google Play Billing は、商品と購入に関する機能で必要な場合に限り Google Play と通信します。支払い情報の取り扱いは Google の
       ポリシーに従います。Clipboard Keeper がクリップボード履歴を Google Play へ送信することはありません。
