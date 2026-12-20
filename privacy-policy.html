@@ -24,7 +24,7 @@
 <body>
   <main>
     <h1>Clipboard Keeper Privacy Policy</h1>
-    <p class="updated">Last updated: December 20, 2026</p>
+    <p class="updated">Last updated: December 21, 2026</p>
 
     <p>
       This Privacy Policy explains how Clipboard Keeper, provided by 2zoo App Studio,
@@ -155,13 +155,33 @@
 
     <h2>Third-party services</h2>
     <p>
-      Versions with OCR use Google ML Kit. Images and recognized text are processed on your device. Google describes diagnostic and usage metrics for this SDK, including device and app information and processing times. Clipboard Keeper does not request direct Internet access.
+      Versions with OCR use Google ML Kit. Images and recognized text are processed on your device. Google describes diagnostic and usage metrics for this SDK, including device and app information and processing times.
       <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>
     </p>
+    <h2>Google Play Billing diagnostics</h2>
     <p>
-      Google Play Billing communicates with Google Play only when needed for product and purchase
-      functions. Its handling of payment information is governed by Google's policies. Clipboard
-      Keeper does not send clipboard history to Google Play.
+      In some versions, including 0.4.1 (27), the Google Play Billing library automatically collects
+      technical diagnostics and sends them to Google over HTTPS to analyze billing performance and
+      connection errors. This can happen when you open the app, even if you never make a purchase.
+      These versions have no in-app switch to disable this collection.
+    </p>
+    <p>
+      Diagnostics can include error messages and response codes, event times and connection attempts,
+      the app package name and version, billing library version, a random value generated for the billing
+      client, device model, manufacturer, Android build, memory capacity, language and region settings,
+      time zone, carrier code and network type. Clipboard Keeper does not provide clipboard contents,
+      saved images or keystrokes to Google Play Billing.
+    </p>
+    <p>
+      Events may be queued on the device before transmission. Deleting clipboard history does not delete
+      diagnostics already sent to Google. Clipboard Keeper does not send these logs to a server operated by the developer.
+      See <a href="https://policies.google.com/privacy?hl=en">Google’s Privacy Policy</a> for how Google
+      handles and retains data.
+    </p>
+    <p>
+      Version 0.7.6 (36) does not request direct Internet access and disables the app’s direct
+      upload route for these diagnostics. Google Play still handles purchases and entitlement checks
+      and may communicate with Google separately.
     </p>
 
     <h2>Changes to this policy</h2>
@@ -179,7 +199,7 @@
     <hr class="section-divider">
 
     <h1>Clipboard Keeper プライバシーポリシー</h1>
-    <p class="updated">最終更新日: 2026年12月20日</p>
+    <p class="updated">最終更新日: 2026年12月21日</p>
 
     <p>
       本プライバシーポリシーは、2zoo App Studio が提供する Clipboard Keeper が情報をどのように取り扱うかを説明するものです。
@@ -271,12 +291,29 @@
 
     <h2>第三者サービス</h2>
     <p>
-      文字認識に対応した版では Google ML Kit を使用し、画像と認識した文字を端末内で処理します。Google はこの SDK の診断・利用状況データとして、端末・アプリ情報や処理時間などを挙げています。Clipboard Keeper はインターネットへの直接接続権限を要求しません。
+      文字認識に対応した版では Google ML Kit を使用し、画像と認識した文字を端末内で処理します。Google はこの SDK の診断・利用状況データとして、端末・アプリ情報や処理時間などを挙げています。
       <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit のデータ開示情報</a>
     </p>
+    <h2>Google Play Billing の診断情報</h2>
     <p>
-      Google Play Billing は、商品と購入に関する機能で必要な場合に限り Google Play と通信します。支払い情報の取り扱いは Google の
-      ポリシーに従います。Clipboard Keeper がクリップボード履歴を Google Play へ送信することはありません。
+      0.4.1（27）を含む一部のバージョンでは、課金機能の動作や接続エラーを分析するため、
+      Google Play Billing ライブラリが技術的な診断情報を自動で収集し、HTTPS で暗号化して Google に送信します。
+      購入をしなくても、アプリを開いたときに送信されることがあります。これらのバージョンでは、アプリ内でこの収集をオフにすることはできません。
+    </p>
+    <p>
+      診断情報には、エラーメッセージや応答コード、発生時刻、接続の試行状況、アプリのパッケージ名とバージョン、
+      課金ライブラリのバージョン、課金機能の初期化時に生成する乱数、端末の機種とメーカー、Android のビルド情報、
+      メモリ容量、言語・地域の設定、タイムゾーン、通信事業者コード、ネットワークの種類が含まれることがあります。
+      Clipboard Keeper はクリップボードの内容、保存画像、キーボードで入力した文字を Google Play Billing に渡しません。
+    </p>
+    <p>
+      診断情報は送信を待つ間、端末に保存されることがあります。クリップボード履歴を削除しても、Google に送信済みの診断情報は削除されません。
+      Clipboard Keeper はこの診断ログを開発者のサーバーには送信しません。Google でのデータの取り扱いと保存期間については、
+      <a href="https://policies.google.com/privacy?hl=ja">Google のプライバシー ポリシー</a>をご覧ください。
+    </p>
+    <p>
+      0.7.6（36）ではインターネットへの直接接続権限を要求せず、アプリからこの診断情報を直接送信する経路を無効にしています。
+      購入や購入済み機能の利用資格の確認には引き続き Google Play を使用し、Google Play が別途 Google と通信する場合があります。
     </p>
 
     <h2>本ポリシーの変更</h2>
